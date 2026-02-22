@@ -16,7 +16,7 @@ let yRaquete = 150;
 let xRaqueteOponente = 585;
 let yRaqueteOponente = 150;
 
-// Placar
+// Placar 0
 let meusPontos =  0;
 let pontosOponente = 0;
 
